@@ -14,8 +14,10 @@ LINES = [
 
 
 def build_formula():
-    """Join the numbered steps into the single entry text."""
-    return "\n".join(LINES)
+    """Join the numbered steps into the single entry text (997 chars)."""
+    text = "\n".join(LINES)
+    assert text.strip(), "formula must not be blank"
+    return text
 
 
 def main():
